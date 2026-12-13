@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Sistem Pemesanan Tiket Wisata
 
 Aplikasi terminal (CLI) Python untuk memesan tiket wisata, dengan dua aktor: Pengguna dan Admin. Proyek akhir mata kuliah Pemrograman Berorientasi Objek.
