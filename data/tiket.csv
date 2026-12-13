@@ -1,0 +1,4 @@
+id_tiket,id_wisata,harga,kuota
+T001,W001,25000,25
+T002,W002,35000,100
+T003,W003,50000,100

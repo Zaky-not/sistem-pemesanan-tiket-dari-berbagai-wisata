@@ -1,0 +1,2 @@
+id_pembayaran,id_pemesanan,kode_metode,total,status
+B001,P001,TUNAI,125000,LUNAS

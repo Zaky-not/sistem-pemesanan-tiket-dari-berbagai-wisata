@@ -1,0 +1,3 @@
+id_akun,username,password_hash,nama,no_telepon,role
+A001,admin,3f416b7e2cf95f1c9457570436a2733d$a24f1baf081543bdab09f76cc020281cff08690cf5cf830371b32a5bcb1ac8fb,Administrator,,admin
+A002,zaky,c853db23b220196eff7b3f55250fb26d$ca5ae092f80dde4a72ac7cb5dec176f8a34dfe23da2ba3052574eccaf0b7979f,muhammad albar al zaky,085749629171,pengguna
