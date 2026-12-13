@@ -7,13 +7,13 @@ Aplikasi terminal (CLI) Python untuk memesan tiket wisata, dengan dua aktor: Pen
 
 | No. | Nama Anggota | NIM | File/Class yang Dikerjakan |
 |---|---|---|---|
-| 1 | [Nama Anggota 1] | [NIM 1] | [Nama file dan class] |
-| 2 | [Nama Anggota 2] | [NIM 2] | [Nama file dan class] |
-| 3 | [Nama Anggota 3] | [NIM 3] | [Nama file dan class] |
+| 1 | Muhammad Albar Al-Zaky | F1E325043 | main.py, AuthService, integrasi PemesananService, pengujian aplikasi |
+| 2 | Ibnu Ubaidillah | F1E325054 | Wisata, Tiket, Pemesanan, WisataService, fitur pemesanan |
+| 3 | Dafa Islami Haris | F1E325038 | Pembayaran, MetodePembayaran, TransferBank, EWallet, TunaiDiLokasi, PembayaranService, CsvRepository|
 
 **Pekerjaan bersama (integrasi, pengujian, dokumentasi):** [diisi sesuai kenyataan]
 
-> Isi tabel sesuai pengerjaan sebenarnya dan riwayat commit di GitHub.
+
 
 ## Tujuan
 
