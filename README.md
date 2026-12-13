@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistem Pemesanan Tiket Wisata
 
 Aplikasi terminal (CLI) Python untuk memesan tiket wisata, dengan dua aktor: Pengguna dan Admin. Proyek akhir mata kuliah Pemrograman Berorientasi Objek.
@@ -268,3 +269,4 @@ Fungsi di `repositories/pabrik.py` mengubah objek menjadi baris CSV dan sebalikn
 - File CSV bisa diedit langsung oleh siapa pun yang punya akses ke folder.
 - Kredensial admin awal tertulis di kode dan belum ada fitur ganti password.
 - Pembayaran hanya simulasi.
+
