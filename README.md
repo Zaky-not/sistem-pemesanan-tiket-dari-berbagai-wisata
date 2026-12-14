@@ -25,7 +25,7 @@ Menerapkan empat pilar OOP dan prinsip SOLID pada aplikasi pemesanan tiket yang 
 
 ## Teknologi
 
-Python 3 (diuji pada 3.13), hanya library bawaan: `csv`, `hashlib`, `hmac`, `secrets`, `getpass`, `abc`, `enum`, `unittest`. Tanpa database.
+Python 3 (diuji pada 3.13), hanya library bawaan: `csv`, `hashlib`, `hmac`, `secrets`, `getpass`, `abc`, `enum`. Tanpa database.
 
 ## Cara Menjalankan
 
@@ -46,8 +46,7 @@ Saat pertama dijalankan, aplikasi membuat akun admin dan tiga destinasi contoh: 
 
 ## Cara Menjalankan Pengujian
 
-```bash
-python -m unittest -v
+
 ```
 
 Tes memakai folder sementara, jadi isi `data/` tidak berubah.
@@ -65,7 +64,7 @@ pemesanan_tiket_wisata/
 ├── services/            # auth, wisata, pemesanan, pembayaran
 ├── tampilan/            # umum, menu_pengguna, menu_admin
 ├── data/                # lima file CSV
-└── tests/               # dasar, test_auth, test_pemesanan
+
 ```
 
 ## Aturan Bisnis
