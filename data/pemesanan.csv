@@ -1,2 +1,4 @@
 id_pemesanan,id_pengguna,id_tiket,jumlah,harga_satuan,tanggal
 P001,A002,T001,5,25000,2026-12-11 20:09
+P002,A003,T001,2,25000,2026-12-14 09:29
+P003,A003,T001,2,26000,2026-12-14 09:53
