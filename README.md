@@ -44,12 +44,7 @@ Saat pertama dijalankan, aplikasi membuat akun admin dan tiga destinasi contoh: 
 
 **Akun Admin awal (hanya untuk pengujian):** username `admin`, password `Admin#12345`.
 
-## Cara Menjalankan Pengujian
 
-
-```
-
-Tes memakai folder sementara, jadi isi `data/` tidak berubah.
 
 ## Struktur Folder
 
