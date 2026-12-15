@@ -1,12 +1,12 @@
 
 # Sistem Pemesanan Tiket Wisata
 
-Aplikasi terminal (CLI) Python untuk memesan tiket wisata, dengan dua aktor: Pengguna dan Admin. Proyek akhir mata kuliah Pemrograman Berorientasi Objek.
+Sistem terminal (CLI) Python untuk memesan tiket wisata, dengan dua aktor: Pengguna dan Admin. Proyek akhir mata kuliah Pemrograman Berorientasi Objek.
 
 
 ## Tujuan
 
-Menerapkan empat pilar OOP dan prinsip SOLID pada aplikasi pemesanan tiket yang datanya tersimpan permanen di CSV.
+Menerapkan empat pilar OOP dan prinsip SOLID pada sistem pemesanan tiket yang datanya tersimpan permanen di CSV.
 
 ## Fitur Pengguna
 
@@ -34,7 +34,7 @@ cd pemesanan_tiket_wisata
 python main.py        # di Linux/macOS: python3 main.py
 ```
 
-Saat pertama dijalankan, aplikasi membuat akun admin dan tiga destinasi contoh: Wisata A Rp25.000, Wisata B Rp35.000, Wisata C Rp50.000 (kuota 100). Destinasi contoh dibuat lagi jika `wisata.csv` dan `tiket.csv` sama-sama kosong.
+Saat pertama dijalankan, sistem membuat akun admin dan tiga destinasi contoh: Wisata A Rp25.000, Wisata B Rp35.000, Wisata C Rp50.000 (kuota 100). Destinasi contoh dibuat lagi jika `wisata.csv` dan `tiket.csv` sama-sama kosong.
 
 ## Login dan Registrasi
 
